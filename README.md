@@ -13,6 +13,26 @@ I’m Jeet, a JS Based full-stack engineer, CSS Enthusiast and an eternal learne
 
 # 💻 My Projects
 
+## [P5X](https://github.com/JeetPatel1016/p5x/releases)
+
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/8d559c95-398e-480b-945b-ee570a3230a1" />
+
+P5X is a polyphonic virtual-analog synthesizer plugin (VST3 + Standalone) for Windows, modelled on a classic late-'70s analog polysynth. All the DSP is written from scratch in C++20: band-limited oscillators (PolyBLEP / PolyBLAMP) with hard sync, a resonant 4-pole ladder filter, analog-style envelopes, Poly-Mod and Wheel-Mod routing, unison, glide and per-voice analog drift, oversampled for clean highs. The hardware-style panel is rendered from Blender scripts, with right-click MIDI Learn on every control, 40 factory presets, and 200+ automated tests plus pluginval running in CI.
+
+<details>
+<summary>Technologies used:</summary>
+
+![C++20](https://img.shields.io/badge/Code-C%2B%2B20-00599C?logo=cplusplus&logoColor=white)
+![JUCE](https://img.shields.io/badge/Code-JUCE%208-8DC63F?logo=juce&logoColor=white)
+![CMake](https://img.shields.io/badge/Code-CMake-064F8C?logo=cmake&logoColor=white)
+![Blender](https://img.shields.io/badge/Code-Blender-E87D0D?logo=blender&logoColor=white)
+![Catch2](https://img.shields.io/badge/Code-Catch2-5C2D91)
+![GitHub Actions](https://img.shields.io/badge/Code-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+
+</details>
+
+[View Repo](https://github.com/JeetPatel1016/p5x)
+
 ## [NextConf](https://nextconf.netlify.app/)
 <img width="2400" height="1350" alt="Desktop - 1" src="https://github.com/user-attachments/assets/085a72f5-c80f-497a-b0ec-7b9b5a0ee904" />
 
@@ -30,26 +50,6 @@ NextConf is a modern conference website with a sleek, responsive design featurin
 </details> 
 
 [View Repo](https://github.com/JeetPatel1016/nextconf)
-
-## [PulseGrid](https://jeetpatel1016.github.io/pulse-grid/)
-<img width="2400" height="1350" alt="Desktop - 2" src="https://github.com/user-attachments/assets/9b8b8117-cf04-4ead-a2b8-76974b3d9b1c" />
-
-PulseGrid is a web-based drum sequencer app that allows users to create, control, and manipulate music patterns with an intuitive interface. Using [this app](https://github.com/sabigara/ytb-drum-sequencer) as a foundation, I refactored the application and built key features such as Tempo adjustment and Volume Mixer.
-
-<details>
-<summary>Technologies used:</summary>
-
-![](https://img.shields.io/badge/Code-React-informational?style=flat&logo=react&logoColor=white&color=61dafb)
-![](https://img.shields.io/badge/Code-Tone.js-informational?style=flat&logo=javascript&logoColor=white&color=64c8c6)
-![](https://img.shields.io/badge/Code-TypeScript-informational?style=flat&logo=typescript&logoColor=white&color=3178c6)
-![](https://img.shields.io/badge/Code-CSS-informational?style=flat&logo=CSS3&logoColor=white&color=1572b6)
-![](https://img.shields.io/badge/Code-TailwindCSS-informational?style=flat&logo=tailwind-css&logoColor=white&color=38b2ac)
-![](https://img.shields.io/badge/Code-Joyride-informational?style=flat&logo=react&logoColor=white&color=fc524d)
-
-</details>
-
-[View Repo](https://github.com/JeetPatel1016/pulse-grid)
-
 
 ## [Up For Grabs (Open-Source Contribution)](https://up-for-grabs.net/#/)
 <img width="2400" height="1350" alt="Desktop - 3" src="https://github.com/user-attachments/assets/08d5de0a-cbdb-447b-a627-48e448dc20ff" />
