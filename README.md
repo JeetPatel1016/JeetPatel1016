@@ -1,6 +1,6 @@
 <a href="https://portfolio-jeetpatel1016.vercel.app/"><img src="./assets/JeetPatel.gif" alt="Jeet Patel" width="100%"></a>
 
-<h3 align="center">Full-stack engineer · React & TypeScript · Python & Node · the odd synthesizer in C++</h3>
+<h3 align="center">Full-stack engineer</h3>
 
 <p align="center">
 I build interfaces with pixel-level care and the back ends that feed them, and I like proving things work: tests, simulations, numbers.
